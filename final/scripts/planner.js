@@ -77,7 +77,6 @@ function renderPlan() {
     weekList.replaceChildren();
     if (plan.length === 0) {
         const empty = document.createElement("p");
-        empty.className = "empty-plan";
         empty.textContent = "Your week is open. Add one small thing to get started.";
         weekList.append(empty);
         planStatus.textContent = "No activities planned yet.";
@@ -93,10 +92,8 @@ function renderPlan() {
         const card = document.createElement("article");
         card.className = entry.done ? "plan-entry plan-entry--done" : "plan-entry";
         const day = document.createElement("p");
-        day.className = "plan-day";
         day.textContent = entry.day;
         const details = document.createElement("div");
-        details.className = "plan-entry-details";
         const heading = document.createElement("h3");
         heading.textContent = activity.name;
         const facts = document.createElement("p");
@@ -104,12 +101,10 @@ function renderPlan() {
         details.append(heading, facts);
         if (entry.note) {
             const note = document.createElement("p");
-            note.className = "plan-note";
             note.textContent = entry.note;
             details.append(note);
         }
         const completionLabel = document.createElement("label");
-        completionLabel.className = "completion-toggle";
         const completionCheckbox = document.createElement("input");
         completionCheckbox.type = "checkbox";
         completionCheckbox.checked = Boolean(entry.done);
@@ -125,7 +120,6 @@ function renderPlan() {
         completionLabel.append(completionCheckbox, document.createTextNode("Done"));
         details.append(completionLabel);
         const remove = document.createElement("button");
-        remove.className = "remove-entry";
         remove.type = "button";
         remove.textContent = "Remove";
         remove.setAttribute("aria-label", `Remove ${activity.name} on ${entry.day}`);

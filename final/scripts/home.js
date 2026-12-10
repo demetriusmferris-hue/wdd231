@@ -12,7 +12,7 @@ let lastDialogTrigger = null;
 
 loadActivities();
 weatherButton.addEventListener("click", loadWeather);
-dialog.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+dialog.querySelector("button").addEventListener("click", () => dialog.close());
 dialog.addEventListener("close", () => {
     if (lastDialogTrigger) lastDialogTrigger.focus();
 });
@@ -54,13 +54,11 @@ function renderActivities() {
         const heading = document.createElement("h3");
         heading.textContent = activity.name;
         const description = document.createElement("p");
-        description.className = "card-description";
         description.textContent = activity.description;
         const facts = document.createElement("p");
         facts.className = "card-facts";
         facts.textContent = `${activity.difficulty} · ${activity.duration} min · ${activity.terrain}`;
         const button = document.createElement("button");
-        button.className = "card-link";
         button.type = "button";
         button.textContent = "See activity details";
         button.setAttribute("aria-label", `See details for ${activity.name}`);
