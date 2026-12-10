@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Demetrious Ferris">
+    <meta name="description" content="Build and save a flexible outdoor exercise schedule for the week with Trailhead's local workout planner.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="My week | Trailhead">
+    <meta property="og:description" content="Choose outdoor activities and save a weekly movement plan right in your browser.">
+    <meta property="og:url" content="https://demetriusmferris-hue.github.io/wdd231/project/planner.html">
+    <meta property="og:image" content="https://demetriusmferris-hue.github.io/wdd231/project/images/trail-hero.svg">
+    <title>My week | Trailhead outdoor planner</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script type="module" src="scripts/planner.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Trailhead home"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="planner.html" aria-current="page">My week</a>
+            <a href="field-notes.html">Field notes</a>
+        </nav>
+    </header>
+
+    <main id="main-content" class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">Your week, your pace</p>
+            <h1>Make a little<br><em>room to move.</em></h1>
+            <p>Pick a day and an activity. Your plan saves automatically in this browser, so you can come back whenever you need a nudge.</p>
+        </section>
+
+        <section class="planner-layout" aria-label="Weekly outdoor exercise planner">
+            <form class="plan-form" id="plan-form">
+                <p class="eyebrow">Add to your week</p>
+                <h2>What sounds good?</h2>
+                <label for="plan-day">Day
+                    <select id="plan-day" name="day" required>
+                        <option value="" selected disabled>Choose a day</option>
+                        <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+                        <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+                    </select>
+                </label>
+                <label for="plan-activity">Activity
+                    <select id="plan-activity" name="activity" required>
+                        <option value="" selected disabled>Loading activities…</option>
+                    </select>
+                </label>
+                <label for="plan-note">A note for yourself <span class="optional">(optional)</span>
+                    <input id="plan-note" name="note" type="text" maxlength="80" placeholder="Pack water, meet Jamie…">
+                </label>
+                <button class="button button-dark" type="submit">Add to my week <span aria-hidden="true">+</span></button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <section class="weekly-plan" aria-labelledby="weekly-plan-heading">
+                <div class="section-heading plan-heading">
+                    <div><p class="eyebrow">A flexible rhythm</p><h2 id="weekly-plan-heading">This week</h2></div>
+                    <button class="text-button" id="clear-plan" type="button">Clear plan</button>
+                </div>
+                <p class="plan-status" id="plan-status" role="status" aria-live="polite"></p>
+                <div class="week-list" id="week-list"></div>
+            </section>
+        </section>
+
+        <aside class="gentle-reminder">
+            <span class="reminder-spark" aria-hidden="true">✳</span>
+            <p><strong>Keep it kind.</strong> Rest days count, plans can change, and a short walk is still a win.</p>
+            <a class="text-link" href="field-notes.html">Read field notes <span aria-hidden="true">↗</span></a>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <p>Find a little space to move. Take it one day at a time.</p>
+        <nav aria-label="Footer navigation"><a href="planner.html">My week</a><a href="field-notes.html">Field notes</a><a href="attributions.html">Attributions</a></nav>
+        <p class="copyright">© <span data-current-year></span> Trailhead · WDD 231 Project</p>
+    </footer>
+</body>
+</html>

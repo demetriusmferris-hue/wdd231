@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Demetrious Ferris">
+    <meta name="description" content="Review the outdoor activity details you submitted to Trailhead.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Activity received | Trailhead">
+    <meta property="og:description" content="Review your Trailhead activity suggestion.">
+    <meta property="og:url" content="https://demetriusmferris-hue.github.io/wdd231/project/submitted.html">
+    <meta property="og:image" content="https://demetriusmferris-hue.github.io/wdd231/project/images/trail-hero.svg">
+    <title>Activity received | Trailhead</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script type="module" src="scripts/submitted.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Trailhead home"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="planner.html">My week</a><a href="field-notes.html">Field notes</a>
+        </nav>
+    </header>
+    <main id="main-content" class="page-main submitted-main">
+        <p class="eyebrow">Thanks for sharing</p>
+        <h1>Your activity<br><em>suggestion.</em></h1>
+        <p class="submitted-intro">Here’s what came through:</p>
+        <dl class="submission-details" id="submission-details"></dl>
+        <p id="submission-status" role="status"></p>
+        <a class="button button-dark" href="index.html">Back to Trailhead <span aria-hidden="true">↗</span></a>
+    </main>
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <p>Find a little space to move. Take it one day at a time.</p>
+        <nav aria-label="Footer navigation"><a href="planner.html">My week</a><a href="field-notes.html">Field notes</a><a href="attributions.html">Attributions</a></nav>
+        <p class="copyright">© <span data-current-year></span> Trailhead · WDD 231 Project</p>
+    </footer>
+</body>
+</html>

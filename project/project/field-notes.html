@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Demetrious Ferris">
+    <meta name="description" content="Practical reminders for comfortable, thoughtful outdoor movement in changing conditions.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Field notes | Trailhead">
+    <meta property="og:description" content="A few thoughtful reminders to help make time outside feel good.">
+    <meta property="og:url" content="https://demetriusmferris-hue.github.io/wdd231/project/field-notes.html">
+    <meta property="og:image" content="https://demetriusmferris-hue.github.io/wdd231/project/images/trail-hero.svg">
+    <title>Field notes | Trailhead outdoor planner</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+    <script type="module" src="scripts/site.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Trailhead home"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="planner.html">My week</a>
+            <a href="field-notes.html" aria-current="page">Field notes</a>
+        </nav>
+    </header>
+
+    <main id="main-content" class="page-main field-notes-main">
+        <section class="page-intro">
+            <p class="eyebrow">Before you head out</p>
+            <h1>Good days start<br><em>with a little care.</em></h1>
+            <p>A few simple checks can make outdoor movement more comfortable. Adjust these ideas to your route, conditions, and own needs.</p>
+        </section>
+
+        <section class="notes-grid" aria-label="Outdoor activity tips">
+            <article class="note-card note-card-dark">
+                <span class="note-number">01</span>
+                <p class="eyebrow">Check in</p>
+                <h2>Start where<br>you are.</h2>
+                <p>Choose an effort that feels manageable today. You can shorten, slow down, or turn around at any time.</p>
+            </article>
+            <article class="note-card">
+                <span class="note-number">02</span>
+                <p class="eyebrow">Look ahead</p>
+                <h2>Let the weather<br>shape the plan.</h2>
+                <p>Check the forecast before leaving. Consider heat, rain, wind, daylight, and how exposed your route is.</p>
+            </article>
+            <article class="note-card">
+                <span class="note-number">03</span>
+                <p class="eyebrow">Be prepared</p>
+                <h2>Bring the<br>basics.</h2>
+                <p>For your route and conditions, think about water, suitable layers, sun protection, and a charged phone.</p>
+            </article>
+            <article class="note-card note-card-sage">
+                <span class="note-number">04</span>
+                <p class="eyebrow">Share the trail</p>
+                <h2>Leave room<br>for everyone.</h2>
+                <p>Follow local signs, give others space, and leave the place as you found it. Choose routes that suit your experience.</p>
+            </article>
+        </section>
+
+        <section class="closing-note">
+            <p class="eyebrow">No perfect week required</p>
+            <h2>Just one good<br><em>next step.</em></h2>
+            <a class="button button-dark" href="planner.html">Make a simple plan <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="suggestion-section" aria-labelledby="suggestion-heading">
+            <p class="eyebrow">Add to the idea list</p>
+            <h2 id="suggestion-heading">What gets you outside?</h2>
+            <p>Share an activity idea for a future Trailhead update.</p>
+            <form class="suggestion-form" action="submitted.html" method="get">
+                <label for="suggestion-name">Name
+                    <input id="suggestion-name" name="name" type="text" autocomplete="name" maxlength="60" required>
+                </label>
+                <label for="suggestion-activity">Activity idea
+                    <input id="suggestion-activity" name="activity" type="text" maxlength="80" required>
+                </label>
+                <label for="suggestion-message">Why it sounds good
+                    <textarea id="suggestion-message" name="message" rows="3" maxlength="240" required></textarea>
+                </label>
+                <button class="button button-dark" type="submit">Review suggestion <span aria-hidden="true">↗</span></button>
+            </form>
+        </section>
+        <p class="health-note">Trailhead is a planning aid, not medical advice. If you have health concerns or are unsure what activity is right for you, consult a qualified health professional.</p>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>trailhead<span class="brand-period">.</span></span></a>
+        <p>Find a little space to move. Take it one day at a time.</p>
+        <nav aria-label="Footer navigation"><a href="planner.html">My week</a><a href="field-notes.html">Field notes</a><a href="attributions.html">Attributions</a></nav>
+        <p class="copyright">© <span data-current-year></span> Trailhead · WDD 231 Project</p>
+    </footer>
+</body>
+</html>

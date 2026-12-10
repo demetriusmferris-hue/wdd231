@@ -1,0 +1,152 @@
+[
+  {
+    "id": "neighborhood-reset",
+    "name": "Neighborhood reset",
+    "type": "Walk",
+    "difficulty": "Easy",
+    "duration": 20,
+    "terrain": "Paved paths",
+    "equipment": "Comfortable shoes",
+    "description": "Take an easy-paced loop close to home. Let your shoulders relax and notice a few things you have not seen before."
+  },
+  {
+    "id": "park-loop",
+    "name": "Park loop",
+    "type": "Walk",
+    "difficulty": "Easy",
+    "duration": 30,
+    "terrain": "Park paths",
+    "equipment": "Water",
+    "description": "Choose a familiar park route and walk at a conversational pace. Add another loop only if you feel like it."
+  },
+  {
+    "id": "brisk-blocks",
+    "name": "Brisk blocks",
+    "type": "Walk",
+    "difficulty": "Moderate",
+    "duration": 25,
+    "terrain": "Sidewalks",
+    "equipment": "Comfortable shoes",
+    "description": "Alternate a few minutes of brisk walking with a few minutes at an easy pace. Keep the effort comfortable."
+  },
+  {
+    "id": "trail-out-and-back",
+    "name": "Trail out-and-back",
+    "type": "Walk",
+    "difficulty": "Moderate",
+    "duration": 40,
+    "terrain": "Marked trail",
+    "equipment": "Water, suitable shoes",
+    "description": "Pick a marked route and turn around when you reach your planned halfway point. Check trail conditions first."
+  },
+  {
+    "id": "hill-walk",
+    "name": "Gentle hill walk",
+    "type": "Walk",
+    "difficulty": "Challenging",
+    "duration": 35,
+    "terrain": "Rolling hills",
+    "equipment": "Water, grippy shoes",
+    "description": "Walk a short, familiar hill at a steady effort. Take breaks as needed and choose a safe, well-maintained route."
+  },
+  {
+    "id": "easy-jog",
+    "name": "Easy jog",
+    "type": "Run",
+    "difficulty": "Moderate",
+    "duration": 25,
+    "terrain": "Paved path",
+    "equipment": "Running shoes, water",
+    "description": "Try a relaxed jog where you can still speak in short sentences. Walk whenever you want a breather."
+  },
+  {
+    "id": "run-walk-intervals",
+    "name": "Run-walk intervals",
+    "type": "Run",
+    "difficulty": "Moderate",
+    "duration": 30,
+    "terrain": "Track or path",
+    "equipment": "Running shoes",
+    "description": "Alternate short, comfortable jogs with walking breaks. Keep the intervals flexible and finish feeling steady."
+  },
+  {
+    "id": "steady-run",
+    "name": "Steady route",
+    "type": "Run",
+    "difficulty": "Challenging",
+    "duration": 40,
+    "terrain": "Familiar route",
+    "equipment": "Running shoes, water",
+    "description": "Follow a familiar route at a controlled pace. Leave enough energy to slow down or shorten the route if needed."
+  },
+  {
+    "id": "sunrise-spin",
+    "name": "Easy morning ride",
+    "type": "Ride",
+    "difficulty": "Easy",
+    "duration": 30,
+    "terrain": "Quiet streets",
+    "equipment": "Helmet, water",
+    "description": "Enjoy a relaxed ride on a route with predictable traffic. Check your bike and wear a properly fitted helmet."
+  },
+  {
+    "id": "bike-path-cruise",
+    "name": "Bike path cruise",
+    "type": "Ride",
+    "difficulty": "Moderate",
+    "duration": 45,
+    "terrain": "Shared path",
+    "equipment": "Helmet, water",
+    "description": "Ride at a comfortable pace on a shared path. Slow down around other trail users and follow posted rules."
+  },
+  {
+    "id": "park-bench-strength",
+    "name": "Park-bench strength",
+    "type": "Strength",
+    "difficulty": "Moderate",
+    "duration": 20,
+    "terrain": "Flat park area",
+    "equipment": "Stable bench",
+    "description": "Use a stable bench for gentle incline push-ups and sit-to-stands. Choose a range of motion that feels comfortable."
+  },
+  {
+    "id": "bodyweight-basics",
+    "name": "Bodyweight basics",
+    "type": "Strength",
+    "difficulty": "Moderate",
+    "duration": 25,
+    "terrain": "Flat open space",
+    "equipment": "No equipment",
+    "description": "Move through a few comfortable rounds of squats, wall push-ups, and calf raises with plenty of rest."
+  },
+  {
+    "id": "stair-steps",
+    "name": "Stair steps",
+    "type": "Strength",
+    "difficulty": "Challenging",
+    "duration": 20,
+    "terrain": "Public steps",
+    "equipment": "Supportive shoes",
+    "description": "Walk a short set of public steps at a measured pace, using the handrail when available. Skip this if the steps are wet."
+  },
+  {
+    "id": "mobility-in-the-park",
+    "name": "Park mobility",
+    "type": "Recovery",
+    "difficulty": "Easy",
+    "duration": 15,
+    "terrain": "Level ground",
+    "equipment": "Comfortable layers",
+    "description": "Take a few minutes for gentle shoulder rolls, ankle circles, and easy stretches without forcing any position."
+  },
+  {
+    "id": "nature-noticing",
+    "name": "Nature-noticing stroll",
+    "type": "Recovery",
+    "difficulty": "Easy",
+    "duration": 20,
+    "terrain": "Easy local path",
+    "equipment": "Comfortable shoes",
+    "description": "Walk slowly and pause to notice sounds, colors, or changing light. There is no pace or distance goal."
+  }
+]
