@@ -4,7 +4,7 @@
         grid-template-columns: 1fr 1fr;
     }
 
-    .hero-art {
+    .page-photo {
         min-height: 22rem;
     }
 
@@ -64,7 +64,7 @@
         padding-bottom: 3.5rem;
     }
 
-    .hero-art {
+    .page-photo {
         min-height: 17rem;
     }
 
@@ -104,7 +104,7 @@
     }
 
     .page-main {
-        width: calc(100% - 2rem);
+        width: 90%;
         padding: 3rem 0;
     }
 

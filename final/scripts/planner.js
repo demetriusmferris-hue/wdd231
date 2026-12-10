@@ -9,8 +9,8 @@ const formStatus = document.querySelector("#form-status");
 const clearButton = document.querySelector("#clear-plan");
 
 let activities = [];
-let plan = loadPlan();
 let storageAvailable = true;
+let plan = loadPlan();
 
 loadActivities();
 renderPlan();
